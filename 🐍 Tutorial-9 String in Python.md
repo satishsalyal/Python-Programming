@@ -1,7 +1,5 @@
 # 🐍 Strings in Python
 
-> **A complete guide to string handling in Python** — declaration, indexing, operators, and built-in functions & methods.
-
 ![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Topic](https://img.shields.io/badge/Topic-Strings-yellow?style=for-the-badge)
 ![Level](https://img.shields.io/badge/Level-Beginner-green?style=for-the-badge)
@@ -491,16 +489,4 @@ False
 
 ---
 
-## 📄 License
 
-This document is for **educational purposes**. Feel free to use and share. 🎓
-
----
-
-<div align="center">
-
-**⭐ If you found this helpful, give it a star! ⭐**
-
-Made with ❤️ for Python learners
-
-</div>
