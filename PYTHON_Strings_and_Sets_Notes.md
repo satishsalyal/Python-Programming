@@ -1,6 +1,5 @@
-# 🐍 Python Complete Notes
-
-> **String Manipulation + Sets** — A clean, exam-ready study guide with examples, tables, and practice programs.
+# 🐍 Python 
+> **String Manipulation + Sets** 
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
 ![Topic](https://img.shields.io/badge/Topics-Strings%20%26%20Sets-green)
@@ -670,6 +669,3 @@ if A == B:
 | Set ops | `\|` union, `&` intersection, `-` difference, `^` symmetric diff |
 
 ---
-
-> 📘 *Compiled from class notes & tutorials — for learning and exam preparation.*
-> ⭐ If these notes helped you, consider giving the repo a star!
