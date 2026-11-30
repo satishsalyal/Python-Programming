@@ -1,5 +1,4 @@
-# 🐍 Python 
-> **String Manipulation + Sets** 
+# 🐍  **String Manipulation + Sets** 
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
 ![Topic](https://img.shields.io/badge/Topics-Strings%20%26%20Sets-green)
