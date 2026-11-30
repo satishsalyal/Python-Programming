@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐍 Python Sets — Study Notes
+# 🐍 Python Sets 
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Topic](https://img.shields.io/badge/Topic-Data%20Types-blueviolet?style=for-the-badge)
@@ -364,10 +364,4 @@ Set A and Set B are equal
 
 ---
 
-<div align="center">
 
-⭐ *If these notes helped you, give the repo a star!* ⭐
-
-**Happy Coding! 🚀**
-
-</div>
