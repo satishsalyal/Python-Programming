@@ -78,7 +78,7 @@ Set of mixed data types: {'Hello', 'Bye', 101, -2}
 
 ---
 
-## ⚠️ Empty Set Gotcha
+## ⚠️ Empty Set 
 
 Empty curly braces `{}` create an **empty dictionary**, not a set!
 To create an empty set, use the **`set()`** function.
